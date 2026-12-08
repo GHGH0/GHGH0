@@ -9,13 +9,7 @@ I am an aspiring Software Developer 💻. Currently, I'm a student focusing on I
 
 <img align="right" alt="GIF" src="https://githubusercontent.com" width="360px"/>
   
-### 🧐 More About Me:
 
-- 🔭 &nbsp; I’m currently studying **Computer Science & IT Development**.
-- 🌱 &nbsp; I’m sharpening my skills in **Python**, **CSS**, and **Database Management**.
-- 👨🏻‍💻 &nbsp; Most of my learning projects are available on [Github](https://github.com)
-- 💬 &nbsp; Ask me about getting started with coding, I am happy to help and connect;
-- 📫 &nbsp; Feel free to reach out to me on [LinkedIn](YOUR_LINKEDIN_URL)
 
 <br>
 
@@ -30,10 +24,5 @@ I am an aspiring Software Developer 💻. Currently, I'm a student focusing on I
 <br>
 <br>
 
-### 📊 Github Stats
-<a href='https://github.com'>
-  
-![Stats Overview](https://vercel.app)
-![Most Used Languages](https://vercel.app)
 
 </a>
